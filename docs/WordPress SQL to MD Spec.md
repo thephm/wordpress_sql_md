@@ -72,7 +72,7 @@ Approved comments are appended under a `## Comments` heading.
 
 ## People
 
-People come from `People.json` (fields per the message\_md guide: `slug`, `first_name`, `last_name`, `profile_full_name`, `ignore`). This tool adds an optional `aliases` field, a list of nicknames, which needs a change to the `Person` class in the hal repo (`person.py`). `People.json` is never modified by the tool.
+People come from `People.json` (fields per the message\_md guide: `slug`, `first_name`, `last_name`, `profile_full_name`, `ignore`). This tool adds an optional `aliases` field, a list of nicknames, which needs a change to the `Person` class in the hal_py repo (`person.py`). `People.json` is never modified by the tool.
 
 | Tier | Match | Result |
 | --- | --- | --- |
@@ -129,7 +129,7 @@ Skips all curl and Wayback checks. Known tracking and session parameters are sti
 
 ## CLI and configuration
 
-The tool follows the pattern of the other converters (`linkedin_md`, `email_md`): it calls `message_md.setup()` and `message_md.get_markdown()`, reads `settings.json`, and lets command-line values override it. The code adds the sibling `hal` and `message_md` repos to `sys.path`.
+The tool follows the pattern of the other converters (`linkedin_md`, `email_md`): it calls `message_md.setup()` and `message_md.get_markdown()`, reads `settings.json`, and lets command-line values override it. The code adds the sibling `hal_py` and `message_md` repos to `sys.path`.
 
 | Option | Purpose |
 | --- | --- |
